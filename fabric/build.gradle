@@ -32,7 +32,14 @@ loom {
         }
     }
 }
-// Loom's remapped jars skip the shared Jar naming, so name them here: biomebound-1.0.0+1.21.1-fabric.jar
+// Loom remaps jar -> remapJar. Give the dev jars a classifier so the two never write the same file.
+jar {
+    archiveClassifier = 'dev'
+}
+sourcesJar {
+    archiveClassifier = 'dev-sources'
+}
+// biomebound-1.0.0+1.21.1-fabric.jar
 remapJar {
     archiveVersion = "${version}+${minecraft_version}-fabric"
 }
