@@ -42,7 +42,7 @@ jobs:
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: fabric/build/libs/!(*-sources|*-javadoc|*-dev).jar
-          name: Biomebound: Creepers ${{ steps.version.outputs.mod }} (Fabric 1.21.1)
+          name: "Biomebound: Creepers ${{ steps.version.outputs.mod }} (Fabric 1.21.1)"
           version: ${{ steps.version.outputs.mod }}+1.21.1-fabric
           version-type: release
           changelog-file: CHANGELOG.md
@@ -62,7 +62,7 @@ jobs:
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: neoforge/build/libs/!(*-sources|*-javadoc|*-dev).jar
-          name: Biomebound: Creepers ${{ steps.version.outputs.mod }} (NeoForge 1.21.1)
+          name: "Biomebound: Creepers ${{ steps.version.outputs.mod }} (NeoForge 1.21.1)"
           version: ${{ steps.version.outputs.mod }}+1.21.1-neoforge
           version-type: release
           changelog-file: CHANGELOG.md
