@@ -9,7 +9,7 @@
           "name": "minecraft:gunpowder",
           "functions": [
             {
-              "type": "minecraft:set_count",
+              "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 0,
@@ -17,7 +17,7 @@
               }
             },
             {
-              "type": "minecraft:enchanted_count_increase",
+              "function": "minecraft:enchanted_count_increase",
               "enchantment": "minecraft:looting",
               "count": {
                 "type": "minecraft:uniform",
@@ -31,18 +31,20 @@
     },
     {
       "rolls": 1,
-      "condition": {
-        "type": "minecraft:entity_properties",
-        "entity": "attacker",
-        "predicate": {
-          "type": "#minecraft:skeletons"
-        }
-      },
       "entries": [
         {
           "type": "minecraft:tag",
           "expand": true,
-          "items": "#minecraft:creeper_drop_music_discs"
+          "name": "minecraft:creeper_drop_music_discs"
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:entity_properties",
+          "entity": "attacker",
+          "predicate": {
+            "type": "#minecraft:skeletons"
+          }
         }
       ]
     },
@@ -54,7 +56,7 @@
           "name": "minecraft:glowstone_dust",
           "functions": [
             {
-              "type": "minecraft:set_count",
+              "function": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
                 "min": 0,
@@ -62,7 +64,7 @@
               }
             },
             {
-              "type": "minecraft:enchanted_count_increase",
+              "function": "minecraft:enchanted_count_increase",
               "enchantment": "minecraft:looting",
               "count": {
                 "type": "minecraft:uniform",

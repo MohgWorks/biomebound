@@ -38,16 +38,16 @@ for k, (name, biomes, extra) in KINDS.items():
     w(f'{D}/tags/worldgen/biome/{e}_biomes.json', {'replace': False, 'values': biomes})
     pools = [
         {'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': 'minecraft:gunpowder', 'functions': [
-            {'type': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': 0, 'max': 2}},
-            {'type': 'minecraft:enchanted_count_increase', 'enchantment': 'minecraft:looting', 'count': {'type': 'minecraft:uniform', 'min': 0.0, 'max': 1.0}}]}]},
-        {'rolls': 1, 'condition': {'type': 'minecraft:entity_properties', 'entity': 'attacker', 'predicate': {'type': '#minecraft:skeletons'}},
-         'entries': [{'type': 'minecraft:tag', 'expand': True, 'items': '#minecraft:creeper_drop_music_discs'}]},
+            {'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': 0, 'max': 2}},
+            {'function': 'minecraft:enchanted_count_increase', 'enchantment': 'minecraft:looting', 'count': {'type': 'minecraft:uniform', 'min': 0.0, 'max': 1.0}}]}]},
+        {'rolls': 1, 'conditions': [{'condition': 'minecraft:entity_properties', 'entity': 'attacker', 'predicate': {'type': '#minecraft:skeletons'}}],
+         'entries': [{'type': 'minecraft:tag', 'expand': True, 'name': 'minecraft:creeper_drop_music_discs'}]},
     ]
     if extra:
         item, lo, hi = extra
         pools.append({'rolls': 1, 'entries': [{'type': 'minecraft:item', 'name': item, 'functions': [
-            {'type': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': lo, 'max': hi}},
-            {'type': 'minecraft:enchanted_count_increase', 'enchantment': 'minecraft:looting', 'count': {'type': 'minecraft:uniform', 'min': 0.0, 'max': 1.0}}]}]})
+            {'function': 'minecraft:set_count', 'count': {'type': 'minecraft:uniform', 'min': lo, 'max': hi}},
+            {'function': 'minecraft:enchanted_count_increase', 'enchantment': 'minecraft:looting', 'count': {'type': 'minecraft:uniform', 'min': 0.0, 'max': 1.0}}]}]})
     w(f'{D}/loot_table/entities/{e}.json', {'type': 'minecraft:entity', 'pools': pools, 'random_sequence': f'biomebound:entities/{e}'})
 w(f'{A}/lang/en_us.json', lang)
 # creeper-like tags so other mods and vanilla checks treat them as creepers where it matters

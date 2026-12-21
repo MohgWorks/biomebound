@@ -1,3 +1,7 @@
+# Biomebound: Creepers 1.0.1 (Minecraft 1.21.1)
+
+- Fixed: creepers now drop their loot again (gunpowder, music discs and themed drops). The 1.0.0 loot tables used the newer format and 1.21.1 ignored them.
+
 # Biomebound: Creepers 1.0.0 (Minecraft 1.21.1)
 
 First release for 1.21.1 (Fabric and NeoForge), same creepers as the 26.4 version.
