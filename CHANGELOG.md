@@ -1,8 +1,8 @@
-# Biomebound: Creepers 1.0.0 (Minecraft 1.21.1)
+## 1.0.0 for Minecraft 1.20.1 (Forge)
 
-First release for 1.21.1 (Fabric and NeoForge), same creepers as the 26.4 version.
+The 26.4 release, backported to Minecraft 1.20.1 on Forge (47.1 or newer). It also runs on NeoForge for 1.20.1.
 
-- 12 biome creepers, each with its own model, texture and trick: Dappled, Sulfur, Glacial, Dune, Mesa, Mire, Bloom, Pale, Tide, Blossom, Vine and Ember.
-- 1.21.1 biomes: Sulfur lives in Dripstone Caves, Pale in the Dark Forest, Dappled in Flower and Birch Forests. Glacial uses the powder snow freeze (leather armor protects).
-- In a themed biome, 75% of creeper spawns become the local creeper. The Ember Creeper brings creepers to the Nether.
-- Spawn eggs, themed drops, glowing details, charged versions, config file config/biomebound.properties.
+- Twelve biome creepers, each with its own model, texture and trick, the same set as the 1.21.1 version.
+- In a themed biome, 75% of creepers that spawn are that biome's creeper (configurable in config/biomebound.properties).
+- 1.20.1 biome swaps match the 1.21.1 version: Dappled in birch forests and meadows, Sulfur in dripstone caves, Pale in dark forests.
+- 1.20.1 has no Freezing effect, so the Glacial Creeper's blast fills the powder snow freeze meter instead.
