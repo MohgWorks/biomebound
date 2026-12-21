@@ -40,6 +40,8 @@ jobs:
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           curseforge-id: ${{ vars.CURSEFORGE_ID || '1887270' }}
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          # Keep going to Modrinth even if CurseForge refuses the upload.
+          curseforge-fail-mode: warn
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: fabric/build/libs/!(*-sources|*-javadoc).jar
           name: "Biomebound: Creepers ${{ steps.version.outputs.mod }} (Fabric)"
@@ -61,6 +63,8 @@ jobs:
           modrinth-token: ${{ secrets.MODRINTH_TOKEN }}
           curseforge-id: ${{ vars.CURSEFORGE_ID || '1887270' }}
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
+          # Keep going to Modrinth even if CurseForge refuses the upload.
+          curseforge-fail-mode: warn
           github-token: ${{ secrets.GITHUB_TOKEN }}
           files: neoforge/build/libs/!(*-sources|*-javadoc).jar
           name: "Biomebound: Creepers ${{ steps.version.outputs.mod }} (NeoForge)"
