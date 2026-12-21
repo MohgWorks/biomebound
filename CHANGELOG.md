@@ -1,3 +1,7 @@
+# Biomebound: Creepers 1.0.1
+
+- Now loads on Minecraft 26.4.0 as well as 26.4.1 (Fabric and NeoForge).
+
 # Biomebound: Creepers 1.0.0
 
 First release, for Minecraft 26.4 (Fabric and NeoForge).
